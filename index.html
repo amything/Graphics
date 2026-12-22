@@ -95,12 +95,12 @@ Bold visual storytelling across advertising, retail and digital campaigns.</titl
   .topnav nav a.current{ color:var(--coral); border-color:var(--coral); }
   .topnav nav a:hover{ border-color:var(--coral); color:var(--coral); }
 
-  /* Resume link: small arrow shows it opens in a new tab */
+  /* Resume link: small arrow shows it downloads a file */
   .topnav nav a.nav-resume{
     display:inline-flex; align-items:center; gap:0.35rem;
   }
   .topnav nav a.nav-resume svg{ transition:transform 0.2s ease; }
-  .topnav nav a.nav-resume:hover svg{ transform:translate(2px,-2px); }
+  .topnav nav a.nav-resume:hover svg{ transform:translateY(2px); }
 
   /* ---------- Hero ---------- */
   .hero{
@@ -484,10 +484,10 @@ Bold visual storytelling across advertising, retail and digital campaigns.</titl
   <div class="logo-text">Amruta J</div>
   <nav>
     <a href="about.html">About Me</a>
-    <a href="Amruta_J_Graphic_Designer.pdf" target="_blank" rel="noopener" class="nav-resume" aria-label="Resume (opens in a new tab)">
+    <a href="Amruta_J_Resume.docx" download="Amruta_J_Resume.docx" class="nav-resume" aria-label="Download resume (Word document)">
       Resume
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 4V15M12 15L7 10M12 15L17 10M5 20H19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </a>
   </nav>
